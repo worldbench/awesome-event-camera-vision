@@ -738,6 +738,7 @@ If you find this work helpful for your research, please kindly consider citing o
 | `EvQA` | [![arXiv](https://img.shields.io/badge/arXiv-2512.11510-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2512.11510)<br>Reconstruction as a Bridge for Event-Based Visual Question Answering | arXiv 2025 | - | - |
 | `Event-MLLM` | [![arXiv](https://img.shields.io/badge/arXiv-2603.27558-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2603.27558)<br>Learning to See through Illumination Extremes with Event Streaming in MLLMs | arXiv 2026 | - | - |
 | `Frozen VLMs on EventBench` | [![arXiv](https://img.shields.io/badge/arXiv-2611.15756-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2611.15756v1)<br>How Far Can Frozen Vision-Language Models Go on Event Data? A Training-Free Study on EventBench | arXiv 2026 | - | - |
+| `EventPilot` | [![arXiv](https://img.shields.io/badge/arXiv-2612.13599-b31b1b?style=flat-square&logo=arxiv)](https://arxiv.org/abs/2612.13599)<br>EventPilot: Event Cameras for Dynamic Driving Reasoning and Planning | arXiv 2026 | [Project](https://eventpilot-drive.github.io/) · [Dataset](https://huggingface.co/datasets/dylanorange/EventPilot) | [GitHub](https://github.com/DylanOrange/EventPilot) |
 |  |
 |  |
 
